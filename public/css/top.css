@@ -1,0 +1,133 @@
+/* 基本設定 */
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* 少し緑がかったグレー */
+    color: #333;
+    line-height: 1.6;
+    display: grid; /* gridを有効にする */
+    grid-template-rows: auto 1fr auto; /* ヘッダー、メイン、フッターの順に配置する */
+    min-height: 100vh; /* 画面全体の高さを確保する */
+}
+
+/* ヘッダー */
+.header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.app-title {
+    margin: 0;
+    font-size: 2em;
+    color: #2c3e50; /* 濃い青色 */
+    font-weight: 700;
+}
+
+/* メインコンテンツ */
+.main-content {
+    max-width: 960px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.hero-section {
+    background-color: #2980b9; /* 鮮やかな青色 */
+    color: #ffffff;
+    padding: 60px 40px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero-text h2 {
+    font-size: 2.5em;
+    margin-top: 0;
+    font-weight: 700;
+}
+
+.hero-text p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* アクションセクション */
+.section-title {
+    font-size: 1.8em;
+    color: #34495e; /* 暗い青色 */
+    border-bottom: 2px solid #bdc3c7;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.action-button {
+    text-decoration: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-align: center;
+    min-width: 200px;
+}
+
+/* 主要なボタン */
+.action-button {
+    background-color: #3498db; /* 青色 */
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(52, 152, 219, 0.2);
+}
+
+.action-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(52, 152, 219, 0.3);
+}
+
+/* 二次的なボタン */
+.secondary-button {
+    background-color: #ffffff;
+    color: #3498db;
+    border: 2px solid #3498db;
+    box-shadow: none;
+}
+
+.secondary-button:hover {
+    background-color: #ecf0f1;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* フッター */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #bdc3c7;
+    color: #7f8c8d;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .button-group {
+        flex-direction: column;
+    }
+
+    .action-button {
+        width: 100%;
+    }
+}

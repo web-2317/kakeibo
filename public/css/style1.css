@@ -1,0 +1,239 @@
+/* ======== bodyとcontainerの基本スタイル ======== */
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    padding: 40px 20px; /* 上の余白を増やしてヘッダーとの重なりを防ぐ */
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto; /* 中央揃え */
+}
+
+/* ======== ▼▼▼ 新しいヘッダーのスタイル ▼▼▼ ======== */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px 30px;
+    width: 100%;
+    box-sizing: border-box;
+    max-height: 111px; /* コンテンツ高さを制限 */
+}
+
+/* 親要素のFlexbox設定 */
+.header-nav {
+    display: flex;
+    justify-content: space-between; /* 子要素を両端に配置 */
+    align-items: center;            /* 子要素を中央で縦に揃える */
+    padding: 10px 20px; /* 見た目を整えるための余白（任意） */
+    border-bottom: 1px solid #ddd; /* 境界線（任意） */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+/* 子要素（nav-links）のFlexbox設定 */
+.nav-links {
+    display: flex;
+    flex-direction: column; /* ここでリンクを縦並びにする */
+    align-items: flex-end;  /* リンクを右揃えにする（任意） */
+}
+
+.nav-links .nav-link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 2px 0; /* リンク間の少しの余白（任意） */
+}
+
+.nav-links .nav-link:hover {
+    text-decoration: underline;
+}
+
+/* ======== ▲▲▲ 新しいヘッダーのスタイル ▲▲▲ ======== */
+
+/* ======== 既存のスタイルの変更・削除 ======== */
+
+/* .header1は不要になったため削除 */
+/* .header1 { ... } */
+
+/* 追加ボタンのコンテナ */
+.action-header {
+    display: flex;
+    justify-content: flex-end; /* ボタンを右寄せ */
+    margin-bottom: 25px;
+}
+
+/* ======== カードリスト以下のスタイル（変更なし）======== */
+
+.card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    width: 100%;
+    max-width: 300px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-left: 5px solid #007bff;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+    margin: 0 0 10px;
+    font-size: 1.5em;
+    color: #007bff;
+}
+
+.card-balance {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #555;
+}
+
+.card-container {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 20px;
+}
+
+.card-actions {
+    position: absolute;
+    top: 27px;
+    right: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.edit-btn, .delete-btn {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.edit-btn {
+    background-color: #4169e1;
+    color: #333;
+}
+
+.edit-btn:hover {
+    background-color: #e0a800;
+}
+
+.delete-btn {
+    background-color: #4169e1;
+    color: #333;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+.detail-card {
+    border-left: 5px solid #28a745;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.form-card {
+    max-width: 500px;
+    margin: 0 auto;
+    border-left: 5px solid #007bff;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+#welcome {
+    font-size: 28px;
+    color: black;
+}
+
+#category {
+    color: black;
+    background-color: red;
+}
+
+#login {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}

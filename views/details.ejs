@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>account details</title>
+  <link rel="stylesheet" href="/css/details.css">
+  <link rel="stylesheet" href="/css/style1.css">
+  <!-- Google Fonts Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <%- include("header.ejs"); %>
+
+  <main>
+    <div class="overview">
+      <h2 class="account-name"><%= account.name %></h2>
+      <% if(locals.isLoggedIn){%>
+        <p class="label">残高</p>
+        <h2 class="balance"><%= account.balance %>円</h2>
+      <% }else{ %>
+        <h2 class="card-title">ログインして確認</h2>
+        <a href="/login" id="login">ログイン</a>
+      <% } %>
+    </div>
+
+    <div class="transactions">
+      <!-- 開発中なので空欄 -->
+    </div>
+  </main>
+
+  <footer>
+    <form action="/accounts" method="get" class="footer-form">
+      <span class="material-icons">home</span>
+      <input type="submit" value="Home" class="footer-input">
+    </form>
+
+    <form action="/accounts/details/<%= account.id %>/edit" method="get" class="footer-form">
+      <span class="material-icons">edit</span>
+      <input type="submit" value="Edit" class="footer-input">
+    </form>
+
+    <form action="/accounts/details/<%= account.id %>/delete" method="post" class="footer-form">
+      <span class="material-icons">delete</span>
+      <input type="submit" value="Delete" class="footer-input">
+    </form>
+  </footer>
+</body>
+</html>

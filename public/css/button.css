@@ -1,0 +1,39 @@
+.button1 {
+    background-color: #4CAF50; /* 緑色 */
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.button1:hover {
+    background-color: #45a049; /* ホバーで少し暗く */
+}
+
+.button-blue {
+    background-color: #007BFF; /* 青色 */
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    /* ▼▼▼ 変更箇所：レスポンシブに対応しづらい下記2行を削除 ▼▼▼ */
+    /* position: relative; */
+    /* left: 600px; */
+}
+
+.button-blue:hover {
+    background-color: #0056b3; /* ホバーで少し暗く */
+}

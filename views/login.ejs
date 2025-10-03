@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ログイン</title>
+    <link rel="stylesheet" href="/css/login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo">App<span class="dot">.</span></div>
+        <form action="/login", method="post">
+            <div class="input-group">
+                <input type="text" placeholder="メールアドレスまたはユーザー名" name="email" required >
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="パスワード" name="password" required >
+            </div>
+            <button type="submit" class="login-button">ログイン</button>
+        </form>
+        <div class="signup-link">
+            アカウントをお持ちでないですか？ <a href="#">登録する</a>
+        </div>
+    </div>
+</body>
+</html>

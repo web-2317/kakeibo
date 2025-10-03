@@ -1,0 +1,14 @@
+
+<header>
+        <nav class="header-nav">
+            <a href="/" class="logo">家計簿アプリ</a>
+            <p id="welcome">こんにちは、<%= locals.username %>さん</p>
+            <div class="nav-links">
+                <% if (locals.isLoggedIn) { %>
+                  <a href="/logout" class="nav-link">ログアウト</a>                  
+                <% } else { %>
+                  <a href="/login" class="nav-link">ログイン</a>
+                <% } %>
+            </div>
+        </nav>
+    </header>

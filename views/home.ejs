@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シンプル家計簿</title>
+    <link rel="stylesheet" href="/css/style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <a href="/home" class="logo">シンプル家計簿</a>
+    </header>
+
+    <main class="main-content">
+        
+        <section class="card balance-card">
+            <h2>残高</h2>
+            <p class="amount"><%= account.balance %> 円</p>
+        </section>
+
+        <section class="card expenses-card">
+            <div class="card-header">
+                <h2>今月の支出</h2>
+            </div>
+            <div class="card-body">
+                <div class="expense-details">
+                    <p class="amount">Example 円</p>
+                </div>
+                <div class="chart-placeholder"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <a href="/new" class="fab">
+      <span class="fab-icon"><i class="fa-solid fa-plus"></i></span>
+    </a>
+
+    <footer class="app-footer">
+        <nav class="footer-nav">
+            <a href="/home" class="nav-item active">
+                <i class="fa-solid fa-house"></i>
+                <span>ホーム</span>
+            </a>
+            <a href="/balance" class="nav-item">
+                <i class="fa-solid fa-wallet"></i>
+                <span>残高</span>
+            </a>
+            <a href="/history" class="nav-item">
+                <i class="fa-solid fa-list"></i>
+                <span>履歴</span>
+            </a>
+            <a href="/analysis" class="nav-item">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>分析</span>
+            </a>
+        </nav>
+    </footer>
+
+</body>
+</html>

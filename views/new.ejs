@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>新しいカードを作成</title>
+  <link rel="stylesheet" href="/css/style1.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Add new account</h1>
+
+    <div class="card form-card">
+      <form action="/create" method="post">
+        <div class="form-group">
+          <label for="name">name:</label>
+          <input type="text" id="name" name="accountName" required>
+        </div>
+
+        <div class="form-group">
+          <label for="balance">balance:</label>
+          <input type="number" id="balance" name="balance" required>
+        </div>
+
+        <input type="submit" class="btn-submit" value = "add">
+      </form>
+    </div>
+
+    <a href="/accounts" class="back-link">← 一覧に戻る</a>
+  </div>
+</body>
+</html>
